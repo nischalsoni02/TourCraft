@@ -1,0 +1,48 @@
+[
+  {
+    "id": "1756108250480nuo6akmn1",
+    "title": "creating new tour on TourCraft",
+    "description": "Guide to create a new tour",
+    "steps": [
+      {
+        "id": "1756108230786",
+        "title": "Add your Title and description here",
+        "description": "this is example description",
+        "position": {
+          "x": 23,
+          "y": 24
+        }
+      },
+      {
+        "id": "1756108236810",
+        "title": "Add all tour steps here",
+        "description": "you can add , delete , edit tour steps here , also set there coordinates.",
+        "position": {
+          "x": 67,
+          "y": 72
+        }
+      },
+      {
+        "id": "1756108245835",
+        "title": "Preview your tour",
+        "description": "See preview for reference.",
+        "position": {
+          "x": 61,
+          "y": 8
+        }
+      },
+      {
+        "id": "1756108788148",
+        "title": "Save you Tour created",
+        "description": "save you current tour.",
+        "position": {
+          "x": 85,
+          "y": 31
+        }
+      }
+    ],
+    "userId": "17560977713529qts5reu9",
+    "createdAt": "2025-08-25T07:50:50.480Z",
+    "updatedAt": "2025-08-25T08:08:56.675Z"
+  }
+]
